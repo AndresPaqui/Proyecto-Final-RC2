@@ -5,27 +5,30 @@
 #include <time.h>
 #include "funciones.h"
 
-int main(){
+int main()
+{
     int option;
-    caratula("Simulador de Prediccion de Contaminacion"); //Presentación del simulador
-    do{
+    caratula("Simulador de Prediccion de Contaminacion"); // Presentación del simulador
+    do
+    {
         menu();
-        option = ingreo_numeroentero("Seleccione una zona de la ciudad", "Opcion no valida, ingrese nuevamente", "Supero el limite, ingrese nuevamente", 1, 6); //Llamado de funcion con sus respectivas validaciones
-        switch (option){
+        option = ingreo_numeroentero("Seleccione una zona de la ciudad", "Opcion no valida, ingrese nuevamente", "Supero el limite, ingrese nuevamente", 1, 6); // Llamado de funcion con sus respectivas validaciones
+        switch (option)
+        {
         case 1:
-            acciones_zonas("Guamani.txt", "Guamani"); //Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
+            acciones_zonas("Belisario.txt", "Belisario"); // Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
             break;
         case 2:
-            acciones_zonas("Cotocollao.txt", "Cotocollao"); //Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
+            acciones_zonas("Cotocollao.txt", "Cotocollao"); // Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
             break;
         case 3:
-            acciones_zonas("Centro.txt", "Centro Historico"); //Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
+            acciones_zonas("Centro.txt", "Centro Historico"); // Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
             break;
         case 4:
-            acciones_zonas("LosChillos.txt", "Valle de los Chillos"); //Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
+            acciones_zonas("Carapungo.txt", "Carapungo"); // Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
             break;
         case 5:
-            acciones_zonas("Tumbaco.txt", "Tumbaco"); //Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
+            acciones_zonas("Tumbaco.txt", "Tumbaco"); // Llamado a la funcion principal del taller, esta función contiene el resto de acciones requeridas en la consigna
             break;
         default:
             break;
