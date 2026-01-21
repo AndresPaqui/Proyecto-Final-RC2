@@ -7,9 +7,14 @@
 
 void caratula(char *message)
 {
-    printf("\t\x1B[34m******************************************\x1B[0m\n");
-    printf("\t\x1B[35m%s\x1B[0m\n", message);
-    printf("\t\x1B[34m******************************************\x1B[0m\n");
+    printf("\x1B[34m     ******************************************\x1B[0m\n");
+    printf("\x1B[35m     |%s|\x1B[0m\n", message);
+    printf("\x1B[34m     ******************************************\x1B[0m\n");
+
+    printf("\n\x1B[34m       Puedes corroborar los datos utilizados\n\t     en la siguiente pagina web\x1B[0m\n\n");
+    printf("\x1B[33m+=================================================+\x1B[0m\n");
+    printf("\x1B[33m|  https://aqicn.org/historical/es/#city:ecuador  |\x1B[0m\n");
+    printf("\x1B[33m+=================================================+\x1B[0m\n\n");
 }
 
 int ingreo_numeroentero(char *message, char *validation, char *limit, int min, int max)
